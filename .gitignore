@@ -1,1 +1,4 @@
 *.gs
+
+# アクセストークン/キーを含む実設定はgit管理外
+backend/cl-config.php
